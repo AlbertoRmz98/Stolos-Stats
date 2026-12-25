@@ -75008,8 +75008,8 @@
       "week": "16",
       "home_team": "PHI",
       "away_team": "HOU",
-      "home_score": "",
-      "away_score": "",
+      "home_score": "13",
+      "away_score": "17",
       "game_type": "REG"
     },
     {
@@ -75173,6 +75173,26 @@
       "game_type": "REG"
     },
     {
+      "date": "2027-01-02",
+      "season": "2026",
+      "week": "17",
+      "home_team": "JAX",
+      "away_team": "WAS",
+      "home_score": "",
+      "away_score": "",
+      "game_type": "REG"
+    },
+    {
+      "date": "2027-01-02",
+      "season": "2026",
+      "week": "17",
+      "home_team": "LAC",
+      "away_team": "KC",
+      "home_score": "",
+      "away_score": "",
+      "game_type": "REG"
+    },
+    {
       "date": "2027-01-03",
       "season": "2026",
       "week": "17",
@@ -75216,38 +75236,8 @@
       "date": "2027-01-03",
       "season": "2026",
       "week": "17",
-      "home_team": "JAX",
-      "away_team": "WAS",
-      "home_score": "",
-      "away_score": "",
-      "game_type": "REG"
-    },
-    {
-      "date": "2027-01-03",
-      "season": "2026",
-      "week": "17",
-      "home_team": "LAC",
-      "away_team": "KC",
-      "home_score": "",
-      "away_score": "",
-      "game_type": "REG"
-    },
-    {
-      "date": "2027-01-03",
-      "season": "2026",
-      "week": "17",
       "home_team": "MIA",
       "away_team": "BUF",
-      "home_score": "",
-      "away_score": "",
-      "game_type": "REG"
-    },
-    {
-      "date": "2027-01-03",
-      "season": "2026",
-      "week": "17",
-      "home_team": "NE",
-      "away_team": "DEN",
       "home_score": "",
       "away_score": "",
       "game_type": "REG"
@@ -75308,6 +75298,16 @@
       "week": "17",
       "home_team": "SF",
       "away_team": "PHI",
+      "home_score": "",
+      "away_score": "",
+      "game_type": "REG"
+    },
+    {
+      "date": "2027-01-03",
+      "season": "2026",
+      "week": "17",
+      "home_team": "NE",
+      "away_team": "DEN",
       "home_score": "",
       "away_score": "",
       "game_type": "REG"
